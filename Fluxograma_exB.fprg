@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Fluxograma_exB"/>
+        <attribute name="authors" value="Vinicius Gonzaga"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-09 11:09:57 "/>
+        <attribute name="created" value="VmluaWNpdXMgR29uemFnYTtWSU7Dg087MjAyNS0wOS0wOTsiMTA6Mjg6MzggIjszMzAw"/>
+        <attribute name="edited" value="VmluaWNpdXMgR29uemFnYTtWSU7Dg087MjAyNS0wOS0wOTsiMTE6MDk6NTcgIjsxOzM0MDk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="valorHora" type="Real" array="False" size=""/>
+            <declare name="horasTrabalhadas" type="Real" array="False" size=""/>
+            <declare name="salarioBruto" type="Real" array="False" size=""/>
+            <declare name="imposto" type="Real" array="False" size=""/>
+            <declare name="salarioLiquido" type="Real" array="False" size=""/>
+            <output expression="&quot;Informe o valor da hora trabalhada:&quot;" newline="True"/>
+            <input variable="valorHora"/>
+            <output expression="&quot;Informe o n&#250;mero de horas trabalhadas no m&#234;s:&quot;" newline="True"/>
+            <input variable="horasTrabalhadas"/>
+            <assign variable="salarioBruto" expression="valorHora*horasTrabalhadas"/>
+            <if expression="salarioBruto &gt; 2000">
+                <then>
+                    <assign variable="imposto" expression="salarioBruto*0.05"/>
+                </then>
+                <else>
+                    <assign variable="imposto" expression="0"/>
+                </else>
+            </if>
+            <assign variable="salarioLiquido" expression="salarioBruto - imposto"/>
+            <output expression="&quot;Sal&#225;rio L&#237;quido: R$ &quot;" newline="True"/>
+            <output expression="salarioLiquido" newline="True"/>
+            <output expression="&quot;Imposto pago: R$ &quot;" newline="True"/>
+            <output expression="imposto" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

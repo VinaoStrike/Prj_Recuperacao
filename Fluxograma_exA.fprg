@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Fluxograma"/>
+        <attribute name="authors" value="Vinicius Gonzaga"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-09 10:26:53 "/>
+        <attribute name="created" value="VmluaWNpdXMgR29uemFnYTtWSU7Dg087MjAyNS0wOS0wOTsiMDk6NTY6MzYgIjszMzA3"/>
+        <attribute name="edited" value="VmluaWNpdXMgR29uemFnYTtWSU7Dg087MjAyNS0wOS0wOTsiMTA6MjY6NTMgIjsxOzM0MDM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Cor" type="String" array="False" size=""/>
+            <output expression="&quot;Digite uma cor&quot;" newline="True"/>
+            <input variable="Cor"/>
+            <if expression="Cor=&quot;amarelo&quot; || Cor=&quot;Amarelo&quot; || Cor=&quot;AMARELO&quot;">
+                <then>
+                    <output expression="&quot;Aten&#231;&#227;o&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="Cor= &quot;vermelho&quot; || Cor=&quot;Vermelho&quot; || Cor=&quot;VERMELHO&quot;">
+                        <then>
+                            <output expression="&quot;Pare !&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="Cor= &quot;verde&quot; || Cor=&quot;Verde&quot; || Cor=&quot;VERDE&quot;">
+                                <then>
+                                    <output expression="&quot;Siga adiante !&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <output expression="&quot;Cor Invalida !&quot;" newline="True"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
